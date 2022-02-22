@@ -1,0 +1,1 @@
+ <small>© 2022 Alicia Harewood. All rights reserved</small>
